@@ -1,18 +1,274 @@
 [
   {
-    "timestamp": "2026-12-15T05:45:16Z",
-    "timestamp_local": "2026-12-15 12:45:16",
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI79 SDN 18 Cipinang Muara",
+    "ispu": 53,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI12 GOR Cendrawasih",
+    "ispu": 45,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI88 RPTRA Ria Damkar Joglo 2",
+    "ispu": 86,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI18 Lebak Bulus",
+    "ispu": 11,
+    "parameter": "NO2",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI42 SDN 01 Sukapura",
+    "ispu": 45,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI83 Kamal Park",
+    "ispu": 38,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
     "station": "DKI13 TMB Gombol Paya, Kalideres",
     "ispu": 51,
     "parameter": "PM25",
-    "tanggal": "12/15/2026 12:00:00"
+    "tanggal": "12/15/2026 13:00:00"
   },
   {
-    "timestamp": "2026-12-15T05:45:16Z",
-    "timestamp_local": "2026-12-15 12:45:16",
-    "station": "DKI06 RPTRA Manggala Bisma, Papanggo",
-    "ispu": 68,
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI85 Komplek Dinas Kebersihan Tegal Alur",
+    "ispu": 45,
     "parameter": "PM25",
-    "tanggal": "12/15/2026 12:00:00"
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI51 RPTRA Manunggal Petukangan Selatan",
+    "ispu": 12,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI33 Kantor Walikota Jakarta Utara (ROOFTOP)",
+    "ispu": 19,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI87 RPTRA Pandawa",
+    "ispu": 9,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI26 RPTRA Melati Duri Pulo",
+    "ispu": 58,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI37 RPTRA Rawa Badak Utara",
+    "ispu": 53,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI82 Taman Sutoyo",
+    "ispu": 48,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI30 Taman Ismail Marzuki",
+    "ispu": 35,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI66 RPTRA Citra Permata",
+    "ispu": 60,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI73 SDN 04 Cibubur",
+    "ispu": 38,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI52 RPTRA Mawar",
+    "ispu": 54,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI06 RPTRA Manggala Bisma, Papanggo",
+    "ispu": 66,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI81 SMPN 179 Jakarta",
+    "ispu": 41,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI19 Pondok Rangon",
+    "ispu": 54,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI34 RPTRA Gading Tarian",
+    "ispu": 38,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI50 RPTRA Duren Tiga",
+    "ispu": 54,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI53 SDN 01 Manggarai",
+    "ispu": 22,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI31 Jakarta Islamic Center (JIC)",
+    "ispu": 41,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI47 Kantor LLHD Jakarta Selatan (ROOFTOP)",
+    "ispu": 38,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI94 Taman Maju Bersama (TMB) Tanjung Duren",
+    "ispu": 58,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI65 Puskesmas Kecamatan Duren Sawit",
+    "ispu": 50,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI60 Waduk Jagakarsa",
+    "ispu": 25,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI09 GOR Ciracas",
+    "ispu": 45,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI80 SDN 18 Pekayon",
+    "ispu": 19,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI68 RPTRA Udara Segar",
+    "ispu": 50,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI25 RPTRA Kebon Melati",
+    "ispu": 53,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
+  },
+  {
+    "timestamp": "2026-12-15T06:18:04Z",
+    "timestamp_local": "2026-12-15 13:18:04",
+    "station": "DKI54 SDN 02 Petukangan Selatan",
+    "ispu": 29,
+    "parameter": "PM25",
+    "tanggal": "12/15/2026 13:00:00"
   }
 ]
